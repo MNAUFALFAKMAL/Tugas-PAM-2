@@ -1,48 +1,39 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Desktop (JVM).
+# Tugas 2 - Pengembangan Aplikasi Mobile - NEWS FEED SIMULATOR
+- **Nama:** Muhammad Naufal Fikri Akmal
+- **NIM:** 123140132
+- **Program Studi:** Teknik Informatika
+- **Kelas:** Pengembangan Aplikasi Mobile RA Minggu 2
 
-* [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - [commonMain](./composeApp/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    the [iosMain](./composeApp/src/iosMain/kotlin) folder would be the right place for such calls.
-    Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./composeApp/src/jvmMain/kotlin)
-    folder is the appropriate location.
+## Hasil Pekerjaan (Screenshot)
+Berikut adalah tampilan aplikasi saat dijalankan:
 
-* [/iosApp](./iosApp/iosApp) contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+<img width="439" height="956" alt="Cuplikan layar 2026-02-19 214728" src="https://github.com/user-attachments/assets/8dae7fc3-3296-495a-bed1-fa96936533c5" />
 
-### Build and Run Android Application
+<img width="438" height="963" alt="Cuplikan layar 2026-02-19 214745" src="https://github.com/user-attachments/assets/2b4a1096-6380-42d6-9fef-f86c86e6835f" />
 
-To build and run the development version of the Android app, use the run configuration from the run widget
-in your IDE’s toolbar or build it directly from the terminal:
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:assembleDebug
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:assembleDebug
-  ```
+## Struktur Project
 
-### Build and Run Desktop (JVM) Application
+composeApp/
+ └── src/
+     ├── commonMain/
+     │    └── kotlin/
+     │         └── com/example/myfirstkmpapp/
+     │              └── NewsFeedSimulator.kt
+     │
+     └── androidMain/
+          └── kotlin/
+               └── com/example/myfirstkmpapp/
+                    └── MainActivity.kt
 
-To build and run the development version of the desktop app, use the run configuration from the run widget
-in your IDE’s toolbar or run it directly from the terminal:
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:run
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:run
-  ```
+## Penjelasan Struktur
 
-### Build and Run iOS Application
+- `NewsFeedSimulator.kt`  
+  Berisi logic utama aplikasi seperti:
+  - Flow berita
+  - Filter
+  - Operator Flow
+  - Coroutine untuk mengambil detail berita
 
-To build and run the development version of the iOS app, use the run configuration from the run widget
-in your IDE’s toolbar or open the [/iosApp](./iosApp) directory in Xcode and run it from there.
-
----
-
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+- `MainActivity.kt`  
+  Berisi implementasi UI Android menggunakan Jetpack Compose.
+  File ini menampilkan data dari Flow dan menangani interaksi user.
