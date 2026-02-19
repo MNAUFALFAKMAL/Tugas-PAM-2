@@ -12,7 +12,7 @@ Berikut adalah tampilan aplikasi saat dijalankan:
 <img width="438" height="963" alt="Cuplikan layar 2026-02-19 214745" src="https://github.com/user-attachments/assets/2b4a1096-6380-42d6-9fef-f86c86e6835f" />
 
 ## Struktur Project
-
+```
 composeApp/
  └── src/
      ├── commonMain/
@@ -24,7 +24,7 @@ composeApp/
           └── kotlin/
                └── com/example/myfirstkmpapp/
                     └── MainActivity.kt
-
+```
 ## Penjelasan Struktur
 
 - `NewsFeedSimulator.kt`  
