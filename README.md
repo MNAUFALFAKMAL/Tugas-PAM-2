@@ -2,7 +2,7 @@
 - **Nama:** Muhammad Naufal Fikri Akmal
 - **NIM:** 123140132
 - **Program Studi:** Teknik Informatika
-- **Kelas:** Pengembangan Aplikasi Mobile RA Minggu 2
+- **Kelas:** Pengembangan Aplikasi Mobile RB Minggu 2
 
 ## Hasil Pekerjaan (Screenshot)
 Berikut adalah tampilan aplikasi saat dijalankan:
